@@ -1,0 +1,40 @@
+# Meeting Mind — default runtime configuration
+# These values can be overridden via environment variables (see .env.example).
+
+# --- LLM ---
+llm_model: "gpt-4o"
+vision_model: "gpt-4o"
+
+# --- Embeddings ---
+embedding_provider: "openai"          # openai | local
+openai_embedding_model: "text-embedding-3-small"
+local_embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+
+# --- ASR ---
+asr_provider: "openai"                # openai | local
+openai_whisper_model: "whisper-1"
+local_whisper_model: "base"           # tiny | base | small | medium | large
+
+# --- Segmentation ---
+segment_min_duration: 30              # seconds
+segment_max_duration: 300             # seconds
+slide_change_threshold: 30.0          # mean pixel-diff threshold
+
+# --- Visual processing ---
+keyframe_interval: 5.0                # seconds between sampled frames
+max_keyframes_per_segment: 5
+enable_visual_captioning: true
+enable_ocr: true
+
+# --- Vector store ---
+chroma_persist_dir: "./data/chroma"
+chroma_collection_name: "meeting_mind"
+retrieval_top_k: 8
+retrieval_min_score: 0.4
+
+# --- QA ---
+max_evidence_iterations: 3
+evidence_threshold: 0.7
+
+# --- Output ---
+output_dir: "./data/outputs"
