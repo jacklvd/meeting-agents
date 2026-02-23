@@ -30,7 +30,7 @@ class Settings(BaseSettings):
     openai_api_key: str = Field(..., alias="OPENAI_API_KEY")
 
     # --- LLM ---
-    llm_model: str = Field("gpt-4o", alias="LLM_MODEL")
+    llm_model: str = Field("gpt-4.1-mini", alias="LLM_MODEL")
     vision_model: str = Field("gpt-4o", alias="VISION_MODEL")
 
     # --- Embeddings ---
