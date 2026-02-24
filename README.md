@@ -24,7 +24,7 @@ The system operates in three phases, mapping directly to the proposal's algorith
 
 ## Project Structure
 
-```
+```bash
 meeting-mind-agent/
 ├── pyproject.toml              # Poetry config & dependencies
 ├── configs/
@@ -96,6 +96,7 @@ poetry run meeting-mind process ./path/to/video.mp4 \
 ```
 
 This will:
+
 1. Segment the video into semantic units
 2. Transcribe audio with Whisper
 3. Extract keyframes and run OCR
